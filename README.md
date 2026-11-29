@@ -1,2 +1,6 @@
 # os
 8086 Operating System
+1. Send a high-level signal to the transistor circuit, which is like pressing the external device's button.  
+2. Shut down the CPU to wait for the external device to finish its task.  
+3. The external device completes its task and triggers a CPU interrupt.  
+4. The CPU is activated, resumes running, and gets the result data from the external device.
