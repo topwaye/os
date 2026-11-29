@@ -1,4 +1,4 @@
-; os.asm
+; kernel.asm
 ; Copyright (C) 2026.3.2 TOP WAYE topwaye@hotmail.com
 ; 8086 Operating System
 
